@@ -1,0 +1,10 @@
+Connected to 192.168.56.108.
+220 (vsFTPd 2.3.4)
+331 Please specify the password.
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+229 Entering Extended Passive Mode (|||14358|).
+150 Here comes the directory listing.
+226 Directory send OK.
+221 Goodbye.

@@ -1,0 +1,18 @@
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-12-16 22:08 -0500
+Nmap scan report for 192.168.56.108
+Host is up (0.0013s latency).
+
+PORT    STATE SERVICE
+445/tcp open  microsoft-ds
+MAC Address: 08:00:27:6E:DE:06 (Oracle VirtualBox virtual NIC)
+
+Host script results:
+| smb-os-discovery: 
+|   OS: Unix (Samba 3.0.20-Debian)
+|   Computer name: metasploitable
+|   NetBIOS computer name: 
+|   Domain name: localdomain
+|   FQDN: metasploitable.localdomain
+|_  System time: 2026-12-16T22:08:59-05:00
+
+Nmap done: 1 IP address (1 host up) scanned in 0.16 seconds

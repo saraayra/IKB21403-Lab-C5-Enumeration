@@ -1,0 +1,112 @@
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-12-16 22:00 -0500
+Nmap scan report for 192.168.56.108
+Host is up (0.0010s latency).
+
+PORT    STATE SERVICE
+445/tcp open  microsoft-ds
+MAC Address: 08:00:27:6E:DE:06 (Oracle VirtualBox virtual NIC)
+
+Host script results:
+| smb-enum-users: 
+|   METASPLOITABLE\backup (RID: 1068)
+|     Full name:   backup
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\bin (RID: 1004)
+|     Full name:   bin
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\bind (RID: 1210)
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\daemon (RID: 1002)
+|     Full name:   daemon
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\dhcp (RID: 1202)
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\distccd (RID: 1222)
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\ftp (RID: 1214)
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\games (RID: 1010)
+|     Full name:   games
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\gnats (RID: 1082)
+|     Full name:   Gnats Bug-Reporting System (admin)
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\irc (RID: 1078)
+|     Full name:   ircd
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\klog (RID: 1206)
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\libuuid (RID: 1200)
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\list (RID: 1076)
+|     Full name:   Mailing List Manager
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\lp (RID: 1014)
+|     Full name:   lp
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\mail (RID: 1016)
+|     Full name:   mail
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\man (RID: 1012)
+|     Full name:   man
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\msfadmin (RID: 3000)
+|     Full name:   msfadmin,,,
+|     Flags:       Normal user account
+|   METASPLOITABLE\mysql (RID: 1218)
+|     Full name:   MySQL Server,,,
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\news (RID: 1018)
+|     Full name:   news
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\nobody (RID: 501)
+|     Full name:   nobody
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\postfix (RID: 1212)
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\postgres (RID: 1216)
+|     Full name:   PostgreSQL administrator,,,
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\proftpd (RID: 1226)
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\proxy (RID: 1026)
+|     Full name:   proxy
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\root (RID: 1000)
+|     Full name:   root
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\service (RID: 3004)
+|     Full name:   ,,,
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\sshd (RID: 1208)
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\sync (RID: 1008)
+|     Full name:   sync
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\sys (RID: 1006)
+|     Full name:   sys
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\syslog (RID: 1204)
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\telnetd (RID: 1224)
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\tomcat55 (RID: 1220)
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\user (RID: 3002)
+|     Full name:   just a user,111,,
+|     Flags:       Normal user account
+|   METASPLOITABLE\uucp (RID: 1020)
+|     Full name:   uucp
+|     Flags:       Normal user account, Account disabled
+|   METASPLOITABLE\www-data (RID: 1066)
+|     Full name:   www-data
+|_    Flags:       Normal user account, Account disabled
+| smb-os-discovery: 
+|   OS: Unix (Samba 3.0.20-Debian)
+|   Computer name: metasploitable
+|   NetBIOS computer name: 
+|   Domain name: localdomain
+|   FQDN: metasploitable.localdomain
+|_  System time: 2026-12-16T22:00:22-05:00
+
+Nmap done: 1 IP address (1 host up) scanned in 0.27 seconds

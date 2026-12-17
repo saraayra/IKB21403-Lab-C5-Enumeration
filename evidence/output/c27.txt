@@ -1,0 +1,22 @@
+PING fe80::a00:27ff:fe6e:de06%eth0 (fe80::a00:27ff:fe6e:de06%eth0) 56 data bytes
+64 bytes from fe80::a00:27ff:fe6e:de06%eth0: icmp_seq=1 ttl=64 time=1.51 ms
+64 bytes from fe80::a00:27ff:fe6e:de06%eth0: icmp_seq=2 ttl=64 time=1.72 ms
+64 bytes from fe80::a00:27ff:fe6e:de06%eth0: icmp_seq=3 ttl=64 time=0.955 ms
+
+--- fe80::a00:27ff:fe6e:de06%eth0 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2015ms
+rtt min/avg/max/mdev = 0.955/1.395/1.720/0.322 ms
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-12-16 22:09 -0500
+Nmap scan report for fe80::a00:27ff:fe6e:de06
+Host is up (0.00099s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE    VERSION
+22/tcp   open  ssh        OpenSSH 4.7p1 Debian 8ubuntu1 (protocol 2.0)
+53/tcp   open  domain     ISC BIND 9.4.2
+2121/tcp open  ftp        ProFTPD 1.3.1
+5432/tcp open  postgresql PostgreSQL DB 8.3.0 - 8.3.7
+MAC Address: 08:00:27:6E:DE:06 (Oracle VirtualBox virtual NIC)
+Service Info: OSs: Linux, Unix; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 6.52 seconds

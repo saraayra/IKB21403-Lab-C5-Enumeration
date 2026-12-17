@@ -1,0 +1,5 @@
+220 metasploitable.localdomain ESMTP Postfix (Ubuntu)
+252 2.0.0 root
+502 5.5.2 Error: command not recognized
+550 5.1.1 <nosuchuser123>: Recipient address rejected: User unknown in local recipient table
+221 2.0.0 Bye

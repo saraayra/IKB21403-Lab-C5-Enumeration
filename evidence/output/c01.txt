@@ -1,0 +1,9 @@
+Looking up status of 192.168.56.108
+	METASPLOITABLE  <00> -         B <ACTIVE> 
+	METASPLOITABLE  <03> -         B <ACTIVE> 
+	METASPLOITABLE  <20> -         B <ACTIVE> 
+	WORKGROUP       <00> - <GROUP> B <ACTIVE> 
+	WORKGROUP       <1e> - <GROUP> B <ACTIVE> 
+
+	MAC Address = 00-00-00-00-00-00
+

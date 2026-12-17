@@ -1,0 +1,20 @@
+tcpdump: WARNING: any: That device doesn't support promiscuous mode
+(Promiscuous mode not supported on the "any" device)
+tcpdump: listening on any, link-type LINUX_SLL2 (Linux cooked v2), snapshot length 262144 bytes
+6 packets captured
+6 packets received by filter
+0 packets dropped by kernel
+reading from file c24.pcap, link-type LINUX_SLL2 (Linux cooked v2), snapshot length 262144
+Warning: interface names might be incorrect
+22:14:00.740526 eth0  Out IP (tos 0x0, ttl 64, id 47457, offset 0, flags [DF], proto TCP (6), length 60)
+    192.168.56.107.40744 > 192.168.56.108.80: Flags [S], cksum 0xf256 (incorrect -> 0xd1f2), seq 1690133921, win 64240, options [mss 1460,sackOK,TS val 656668664 ecr 0,nop,wscale 8], length 0
+22:14:00.741596 eth0  In  IP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto TCP (6), length 60)
+    192.168.56.108.80 > 192.168.56.107.40744: Flags [S.], cksum 0x16ca (correct), seq 580003566, ack 1690133922, win 5792, options [mss 1460,sackOK,TS val 153064 ecr 656668664,nop,wscale 6], length 0
+22:14:00.741643 eth0  Out IP (tos 0x0, ttl 64, id 47458, offset 0, flags [DF], proto TCP (6), length 52)
+    192.168.56.107.40744 > 192.168.56.108.80: Flags [.], cksum 0xf24e (incorrect -> 0x5b39), ack 1, win 251, options [nop,nop,TS val 656668665 ecr 153064], length 0
+22:14:00.741807 eth0  Out IP (tos 0x0, ttl 64, id 47459, offset 0, flags [DF], proto TCP (6), length 52)
+    192.168.56.107.40744 > 192.168.56.108.80: Flags [F.], cksum 0xf24e (incorrect -> 0x5b37), seq 1, ack 1, win 251, options [nop,nop,TS val 656668666 ecr 153064], length 0
+22:14:00.743059 eth0  In  IP (tos 0x0, ttl 64, id 29447, offset 0, flags [DF], proto TCP (6), length 52)
+    192.168.56.108.80 > 192.168.56.107.40744: Flags [F.], cksum 0x5bd6 (correct), seq 1, ack 2, win 91, options [nop,nop,TS val 153064 ecr 656668666], length 0
+22:14:00.743069 eth0  Out IP (tos 0x0, ttl 64, id 47460, offset 0, flags [DF], proto TCP (6), length 52)
+    192.168.56.107.40744 > 192.168.56.108.80: Flags [.], cksum 0xf24e (incorrect -> 0x5b35), ack 2, win 251, options [nop,nop,TS val 656668667 ecr 153064], length 0

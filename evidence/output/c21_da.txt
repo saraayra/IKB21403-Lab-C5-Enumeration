@@ -1,0 +1,59 @@
+$ grep "^cn" c21.txt
+cn: Administrators
+cn: Protected Users
+cn: Cryptographic Operators
+cn: Performance Monitor Users
+cn: DnsAdmins
+cn: Read-only Domain Controllers
+cn: Distributed COM Users
+cn: Domain Guests
+cn: Domain Admins
+cn: Guests
+cn: Domain Controllers
+cn: Users
+cn: IIS_IUSRS
+cn: Remote Desktop Users
+cn: Group Policy Creator Owners
+cn: Allowed RODC Password Replication Group
+cn: Domain Computers
+cn: Backup Operators
+cn: Incoming Forest Trust Builders
+cn: Network Configuration Operators
+cn: Enterprise Admins
+cn: Cert Publishers
+cn: Replicator
+cn: Print Operators
+cn: Terminal Server License Servers
+cn: RAS and IAS Servers
+cn: Enterprise Read-only Domain Controllers
+cn: Schema Admins
+cn: Account Operators
+cn: Server Operators
+cn: Performance Log Users
+cn: Certificate Service DCOM Access
+cn: Windows Authorization Access Group
+cn: Denied RODC Password Replication Group
+cn: Event Log Readers
+cn: Pre-Windows 2000 Compatible Access
+cn: DnsUpdateProxy
+cn: Domain Users
+$ python3 windapsearch.py -d domain.local --dc-ip 192.168.56.107 -u administrator@domain.local -p ******** --da
+[+] Using Domain Controller at: 192.168.56.107
+[+] Getting defaultNamingContext from Root DSE
+[+]	Found: DC=domain,DC=local
+[+] Attempting bind
+[+]	...success! Binded as: 
+[+]	 u:DOMAIN\Administrator
+[+] Attempting to enumerate all Domain Admins
+[+] Using DN: CN=Domain Admins,CN=Users.CN=Domain Admins,CN=Users,DC=domain,DC=local
+[+]	Found 1 Domain Admins:
+
+cn: Administrator
+
+[+] Using DN: CN=Domain Admins,CN=Users.CN=Domain Admins,CN=Users,DC=domain,DC=local
+[+]	Found 1 Domain Admins:
+
+cn: Administrator
+
+
+[*] Bye!

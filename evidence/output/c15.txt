@@ -1,0 +1,5 @@
+
+; <<>> DiG 9.20.27-2-Debian <<>> @192.168.56.108 localdomain AXFR
+; (1 server found)
+;; global options: +cmd
+; Transfer failed.

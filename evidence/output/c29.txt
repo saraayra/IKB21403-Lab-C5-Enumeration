@@ -1,0 +1,12 @@
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-12-16 22:00 -0500
+Nmap scan report for 192.168.56.108
+Host is up (0.0012s latency).
+
+PORT   STATE SERVICE
+25/tcp open  smtp
+|_smtp-open-relay: Server doesn't seem to be an open relay, all tests failed
+| smtp-enum-users: 
+|_  Method RCPT returned a unhandled status code.
+MAC Address: 08:00:27:6E:DE:06 (Oracle VirtualBox virtual NIC)
+
+Nmap done: 1 IP address (1 host up) scanned in 18.28 seconds
